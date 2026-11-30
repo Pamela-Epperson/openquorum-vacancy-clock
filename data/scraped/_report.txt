@@ -2,7 +2,7 @@ CO: 70 rows (25 full / 45 provisional) — missing: totalSeats×45, constituent�
 WA: 126 rows (24 full / 102 provisional) — missing: totalSeats×102, constituent×102
 OR: FAILED — HTTP 429
 CA: 253 rows (31 full / 222 provisional) — missing: totalSeats×222, constituent×222
-FL: 290 rows (30 full / 260 provisional) — missing: totalSeats×260, constituent×260
+FL: 292 rows (30 full / 262 provisional) — missing: totalSeats×262, constituent×262
 OH: 102 rows (25 full / 77 provisional) — missing: totalSeats×77, constituent×77
 TX: 263 rows (40 full / 223 provisional) — missing: totalSeats×223, constituent×223
 AZ: 48 rows (13 full / 35 provisional) — missing: totalSeats×35, constituent×35

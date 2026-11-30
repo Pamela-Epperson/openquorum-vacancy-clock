@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-23T22:16:46.439Z",
+  "scrapedAt": "2026-11-30T23:46:10.431Z",
   "registry": {
     "profile": "fl",
     "mode": "inventory",
@@ -14,12 +14,12 @@
   },
   "summary": {
     "state": "FL",
-    "total": 290,
+    "total": 292,
     "full": 30,
-    "provisional": 260,
+    "provisional": 262,
     "missingFields": {
-      "totalSeats": 260,
-      "constituent": 260
+      "totalSeats": 262,
+      "constituent": 262
     }
   },
   "rows": [
@@ -34,7 +34,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -48,7 +48,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -62,7 +62,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -76,7 +76,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -90,7 +90,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -104,7 +104,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -118,7 +118,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -132,7 +132,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -146,7 +146,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -160,7 +160,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -174,7 +174,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -188,7 +188,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -202,7 +202,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -216,7 +216,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -230,7 +230,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -244,7 +244,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -258,7 +258,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -272,7 +272,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -286,7 +286,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -300,7 +300,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -314,7 +314,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -328,7 +328,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -342,7 +342,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -356,7 +356,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -370,7 +370,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -384,7 +384,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -398,7 +398,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -412,7 +412,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -426,7 +426,7 @@
       "constituent": "Florida businesses & licensed CPAs · audit integrity",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and disciplines Florida's certified public accountants. Nine members appointed by the Governor with Senate confirmation — seven CPAs and two lay members (F.S. 473.303).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-473/section-473-303/"
@@ -442,7 +442,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -456,7 +456,7 @@
       "constituent": "Floridians & licensed architects/interior designers · building safety",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and regulates Florida's architects and interior designers. Eleven members appointed by the Governor with Senate confirmation — five architects, three interior designers, three laypersons (F.S. 481.205).",
       "seatSource": "https://www.flsenate.gov/laws/statutes/2024/481.205"
@@ -472,7 +472,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -486,7 +486,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -500,7 +500,7 @@
       "constituent": "Florida chiropractic patients & licensees",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and disciplines Florida's chiropractic physicians. Seven members appointed by the Governor with Senate confirmation (F.S. 460.404).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-460/section-460-404/"
@@ -516,7 +516,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -530,7 +530,7 @@
       "constituent": "Floridians seeking mental-health care & licensed therapists",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses Florida's clinical social workers, marriage & family therapists, and mental health counselors. Nine members appointed by the Governor with Senate confirmation — two of each profession plus three lay members (F.S. 491.004).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-491/section-491-004/"
@@ -546,7 +546,7 @@
       "constituent": "Florida salon clients & licensed cosmetologists",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and regulates Florida's cosmetology practice and salons. Seven members appointed by the Governor with Senate confirmation — five cosmetologists and two laypersons (F.S. 477.019).",
       "seatSource": "https://www.flsenate.gov/laws/statutes/2024/477.019"
@@ -562,7 +562,7 @@
       "constituent": "Florida dental patients & licensed dentists/hygienists",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and disciplines Florida's dentists and dental hygienists. Eleven members appointed by the Governor with Senate confirmation — seven dentists, two dental hygienists, two laypersons (F.S. 466.004).",
       "seatSource": "https://www.flsenate.gov/laws/statutes/2024/466.004"
@@ -578,7 +578,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -592,7 +592,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -606,7 +606,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -620,7 +620,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -634,7 +634,7 @@
       "constituent": "Florida's 12 state universities, students & faculty",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "14 of 17 seats are governor-appointed (3 ex officio)",
       "mandate": "Constitutional governing body of Florida's State University System. Seventeen members; fourteen appointed by the Governor and Senate-confirmed, plus three ex-officio members (Commissioner of Education, faculty-senates council chair, student association chair) (Fla. Const. Art. IX, Sec. 7).",
       "seatSource": "https://codes.findlaw.com/fl/florida-constitution1968-revision/fl-const-art-9-sect-7/"
@@ -650,7 +650,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -664,7 +664,7 @@
       "constituent": "Floridians & licensed landscape architects · public spaces",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and regulates Florida's landscape architects. Seven members appointed by the Governor with Senate confirmation — five landscape architects and two laypersons (F.S. 481.305).",
       "seatSource": "https://www.flsenate.gov/laws/statutes/2024/481.305"
@@ -680,7 +680,7 @@
       "constituent": "Florida massage clients & licensed massage therapists",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and regulates Florida's massage therapists and establishments. Seven members appointed by the Governor with Senate confirmation — five massage therapists and two laypersons (F.S. 480.035).",
       "seatSource": "https://flsenate.gov/laws/statutes/2023/480.035"
@@ -696,7 +696,7 @@
       "constituent": "Florida patients & licensed physicians",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and disciplines Florida physicians. Fifteen members appointed by the Governor with Senate confirmation — twelve physicians, three consumer members (Fla. Stat. § 458.307).",
       "seatSource": "https://www.flsenate.gov/Laws/Statutes/2024/458.307"
@@ -712,7 +712,7 @@
       "constituent": "Florida patients & licensed nurses",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and disciplines Florida's nurses. Thirteen members appointed by the Governor and confirmed by the Senate — registered and practical nurses plus consumer members (F.S. 464.004).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-464/section-464-004/"
@@ -728,7 +728,7 @@
       "constituent": "Florida nursing-home residents & licensed administrators",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and disciplines Florida's nursing home administrators. Seven members appointed by the Governor with Senate confirmation — three administrators, two health-care practitioners, two laypersons (F.S. 468.1665).",
       "seatSource": "https://law.justia.com/codes/florida/2018/title-xxxii/chapter-468/part-ii/section-468.1665/"
@@ -744,7 +744,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -758,7 +758,7 @@
       "constituent": "Florida eyewear consumers & licensed opticians",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and regulates Florida's opticians. Seven members appointed by the Governor with Senate confirmation — five opticians and two laypersons (F.S. 484.003).",
       "seatSource": "https://flsenate.gov/Laws/Statutes/2023/0484.003"
@@ -774,7 +774,7 @@
       "constituent": "Florida eye-care patients & licensed optometrists",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and regulates Florida's optometrists. Seven members appointed by the Governor with Senate confirmation — five optometrists and two consumer members (F.S. 463.003).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-463/section-463-003/"
@@ -790,7 +790,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -804,7 +804,7 @@
       "constituent": "Florida patients & licensed D.O. physicians",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and disciplines Florida's osteopathic physicians. Seven members appointed by the Governor with Senate confirmation — five D.O.s and two consumer members (F.S. 459.004).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-459/section-459-004/"
@@ -820,7 +820,7 @@
       "constituent": "Florida patients & licensed pharmacists · drug safety",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses pharmacists and regulates pharmacy practice in Florida. Nine members appointed by the Governor with Senate confirmation — seven pharmacists and two consumer members (F.S. 465.004).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-465/section-465-004/"
@@ -836,7 +836,7 @@
       "constituent": "Florida patients & licensed physical therapists",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and regulates Florida's physical therapists and PT assistants. Seven members appointed by the Governor with Senate confirmation (F.S. 486.023).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-486/section-486-023/"
@@ -852,7 +852,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -866,7 +866,7 @@
       "constituent": "Florida patients & licensed podiatrists",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and disciplines Florida's podiatric physicians. Seven members appointed by the Governor with Senate confirmation — five podiatrists and two consumer members (F.S. 461.005).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-461/"
@@ -882,7 +882,7 @@
       "constituent": "Floridians & licensed professional engineers · public safety",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and regulates Florida's professional engineers. Eleven members appointed by the Governor — nine licensed engineers and two lay members (F.S. 471.007).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-471/section-471-007/"
@@ -898,7 +898,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -912,7 +912,7 @@
       "constituent": "Floridians seeking psychological care & licensed psychologists",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and regulates Florida's psychologists. Seven members appointed by the Governor with Senate confirmation — five psychologists and two consumer members (F.S. 490.004).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-490/section-490-004/"
@@ -928,7 +928,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -942,7 +942,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -956,7 +956,7 @@
       "constituent": "Florida pet owners, livestock & licensed veterinarians",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and disciplines Florida's veterinarians. Seven members appointed by the Governor with Senate confirmation — five veterinarians and two laypersons (F.S. 474.204).",
       "seatSource": "https://www.flsenate.gov/laws/statutes/2025/474.204"
@@ -972,7 +972,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -986,7 +986,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1000,7 +1000,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1014,7 +1014,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1028,7 +1028,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1042,7 +1042,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1056,7 +1056,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1070,7 +1070,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1084,7 +1084,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1098,7 +1098,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1112,7 +1112,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1126,7 +1126,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1140,7 +1140,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1154,7 +1154,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1168,7 +1168,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1182,7 +1182,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1196,7 +1196,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1210,7 +1210,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1224,7 +1224,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1238,7 +1238,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1252,7 +1252,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1266,7 +1266,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1280,7 +1280,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1294,7 +1294,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1308,7 +1308,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1322,7 +1322,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1336,7 +1336,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1350,7 +1350,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1364,7 +1364,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1378,7 +1378,7 @@
       "constituent": "Florida building owners & licensed contractors · construction safety",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and disciplines Florida's construction contractors. Eighteen members appointed by the Governor with Senate confirmation — sixteen contractor/building-official members and two consumer members (F.S. 489.107).",
       "seatSource": "https://www.flsenate.gov/laws/statutes/2025/489.107"
@@ -1394,7 +1394,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1408,7 +1408,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1422,7 +1422,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1436,7 +1436,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1450,7 +1450,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1464,7 +1464,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1478,7 +1478,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1492,7 +1492,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1506,7 +1506,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1520,7 +1520,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1534,7 +1534,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1548,7 +1548,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1562,7 +1562,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1576,7 +1576,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1590,7 +1590,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1604,7 +1604,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1618,7 +1618,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1632,7 +1632,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1646,7 +1646,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1660,7 +1660,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1674,7 +1674,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1688,7 +1688,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1702,7 +1702,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1716,7 +1716,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1730,7 +1730,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1744,7 +1744,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1758,7 +1758,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1772,7 +1772,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1786,7 +1786,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1800,7 +1800,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1814,7 +1814,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1828,7 +1828,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1842,7 +1842,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1856,7 +1856,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1870,7 +1870,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1884,7 +1884,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1898,7 +1898,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1912,7 +1912,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1926,7 +1926,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1940,7 +1940,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1954,7 +1954,7 @@
       "constituent": "Floridians affected by state environmental standards",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Sets Florida's environmental standards and rules for the Department of Environmental Protection. Seven members appointed by the Governor with Senate confirmation, representing agriculture, development, local government, the environmental community, the public and science (F.S. 403.804).",
       "seatSource": "https://www.flsenate.gov/laws/statutes/2025/403.804"
@@ -1970,7 +1970,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1984,7 +1984,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -1998,7 +1998,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2012,7 +2012,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2026,7 +2026,7 @@
       "constituent": "Every Floridian in a built structure · statewide building code",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Develops and maintains the Florida Building Code. Nineteen members appointed by the Governor with Senate confirmation, representing design, construction, building-official, fire-safety and related sectors (F.S. 553.74).",
       "seatSource": "https://www.flsenate.gov/laws/statutes/2025/553.74"
@@ -2042,7 +2042,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2056,7 +2056,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2070,7 +2070,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2084,7 +2084,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2098,7 +2098,7 @@
       "constituent": "Florida's citrus growers, processors & the industry",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Governs the Florida Department of Citrus and the state's citrus marketing and research. Eleven members appointed by the Governor, each an experienced Florida citrus grower, shipper or processor (F.S. 601.04).",
       "seatSource": "https://www.flsenate.gov/laws/statutes/2024/601.04"
@@ -2114,7 +2114,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2128,7 +2128,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2142,7 +2142,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2156,7 +2156,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2170,7 +2170,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2184,7 +2184,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2198,7 +2198,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2212,7 +2212,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2226,7 +2226,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2240,7 +2240,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2254,7 +2254,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2268,7 +2268,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2282,7 +2282,7 @@
       "constituent": "Florida's fish, wildlife & outdoors",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Manages Florida's fish and wildlife resources — a constitutional commission. Seven members appointed by the Governor with Senate confirmation, staggered five-year terms (Fla. Const. Art. IV, Sec. 9).",
       "seatSource": "https://codes.findlaw.com/fl/florida-constitution1968-revision/fl-const-art-4-sect-9/"
@@ -2298,7 +2298,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2312,7 +2312,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2326,7 +2326,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2340,7 +2340,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2354,7 +2354,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2368,7 +2368,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2382,7 +2382,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2396,7 +2396,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2410,7 +2410,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2424,7 +2424,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2438,7 +2438,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2452,7 +2452,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2466,7 +2466,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2480,7 +2480,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2494,7 +2494,7 @@
       "constituent": "Every Florida utility ratepayer · electric, gas, water, telecom",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Regulates Florida's investor-owned electric, natural-gas, water, and telecom utilities and their rates. Five commissioners appointed by the Governor from a nominating council's slate, Senate-confirmed (F.S. 350.031).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxvii/chapter-350/section-350-031/"
@@ -2510,7 +2510,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2524,7 +2524,7 @@
       "constituent": "Florida home buyers & licensed real estate brokers",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Licenses and regulates Florida's real estate brokers and sales associates. Seven members appointed by the Governor with Senate confirmation — five licensees and two consumer members (F.S. 475.02).",
       "seatSource": "https://law.justia.com/codes/florida/title-xxxii/chapter-475/section-475-02/"
@@ -2540,7 +2540,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2554,7 +2554,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2568,7 +2568,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2582,7 +2582,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2596,7 +2596,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2610,7 +2610,7 @@
       "constituent": "Florida travelers & the statewide transportation system",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Citizen oversight board for the Florida Department of Transportation — policy, accountability, and major-project review. Nine members appointed by the Governor with Senate confirmation (F.S. 20.23).",
       "seatSource": "https://law.justia.com/codes/florida/title-iv/chapter-20/section-20-23/"
@@ -2626,7 +2626,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2640,7 +2640,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2654,7 +2654,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2668,7 +2668,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2682,7 +2682,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2696,7 +2696,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2710,7 +2710,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2724,7 +2724,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2738,7 +2738,7 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
@@ -2752,11 +2752,25 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
       "id": 192,
+      "name": "Halifax Health Board of Commissioners",
+      "domain": "health",
+      "totalSeats": null,
+      "vacantSeats": 0,
+      "vacantSince": null,
+      "authority": "Governor's Appointments Office",
+      "constituent": null,
+      "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
+      "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
+      "lastVerified": "2026-11-30",
+      "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
+    },
+    {
+      "id": 193,
       "name": "Hamilton County Development Authority Board of Supervisors",
       "domain": "justice",
       "totalSeats": null,
@@ -2766,11 +2780,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 193,
+      "id": 194,
       "name": "Hamilton County Memorial Hospital Board",
       "domain": "health",
       "totalSeats": null,
@@ -2780,11 +2794,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 194,
+      "id": 195,
       "name": "Hardee County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -2794,11 +2808,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 195,
+      "id": 196,
       "name": "Health Care District of Palm Beach County",
       "domain": "health",
       "totalSeats": null,
@@ -2808,11 +2822,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 196,
+      "id": 197,
       "name": "Health Care Innovation Council",
       "domain": "health",
       "totalSeats": null,
@@ -2822,11 +2836,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 197,
+      "id": 198,
       "name": "Hernando County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -2836,11 +2850,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 198,
+      "id": 199,
       "name": "Higher Education Facilities Financing Authority",
       "domain": "education",
       "totalSeats": null,
@@ -2850,11 +2864,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 199,
+      "id": 200,
       "name": "Highlands County Housing Authority",
       "domain": "environment",
       "totalSeats": null,
@@ -2864,11 +2878,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 200,
+      "id": 201,
       "name": "Holmes County Hospital Corporation",
       "domain": "health",
       "totalSeats": null,
@@ -2878,11 +2892,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 201,
+      "id": 202,
       "name": "Holmes County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -2892,11 +2906,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 202,
+      "id": 203,
       "name": "Immokalee Water and Sewer District, Collier County",
       "domain": "environment",
       "totalSeats": null,
@@ -2906,11 +2920,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 203,
+      "id": 204,
       "name": "Indian River County Housing Authority",
       "domain": "equity",
       "totalSeats": null,
@@ -2920,11 +2934,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 204,
+      "id": 205,
       "name": "Indian River State College District Board of Trustees",
       "domain": "education",
       "totalSeats": null,
@@ -2934,11 +2948,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 205,
+      "id": 206,
       "name": "Institute for Freedom in the Americas Board of Directors",
       "domain": "justice",
       "totalSeats": null,
@@ -2948,11 +2962,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 206,
+      "id": 207,
       "name": "Jackson County Hospital District",
       "domain": "health",
       "totalSeats": null,
@@ -2962,11 +2976,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 207,
+      "id": 208,
       "name": "Jacksonville Port Authority",
       "domain": "justice",
       "totalSeats": null,
@@ -2976,11 +2990,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 208,
+      "id": 209,
       "name": "Jacksonville Transportation Authority",
       "domain": "justice",
       "totalSeats": null,
@@ -2990,11 +3004,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 209,
+      "id": 210,
       "name": "Judges of Compensation Claims",
       "domain": "justice",
       "totalSeats": null,
@@ -3004,11 +3018,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 210,
+      "id": 211,
       "name": "Judicial Qualifications Commission",
       "domain": "justice",
       "totalSeats": null,
@@ -3018,11 +3032,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 211,
+      "id": 212,
       "name": "Juvenile Justice and Delinquency Prevention State Advisory Group",
       "domain": "justice",
       "totalSeats": null,
@@ -3032,11 +3046,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 212,
+      "id": 213,
       "name": "Juvenile Welfare Board of Pinellas County",
       "domain": "justice",
       "totalSeats": null,
@@ -3046,11 +3060,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 213,
+      "id": 214,
       "name": "Lake Shore Hospital Authority of Columbia County",
       "domain": "health",
       "totalSeats": null,
@@ -3060,11 +3074,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 214,
+      "id": 215,
       "name": "Lee County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -3074,11 +3088,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 215,
+      "id": 216,
       "name": "Lower Florida Keys Hospital District, Monroe County",
       "domain": "health",
       "totalSeats": null,
@@ -3088,11 +3102,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 216,
+      "id": 217,
       "name": "Madison County Board of County Commissioners",
       "domain": "justice",
       "totalSeats": null,
@@ -3102,11 +3116,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 217,
+      "id": 218,
       "name": "Madison County Health and Hospital Board",
       "domain": "health",
       "totalSeats": null,
@@ -3116,11 +3130,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 218,
+      "id": 219,
       "name": "Manatee County Board of County Commissioners",
       "domain": "justice",
       "totalSeats": null,
@@ -3130,11 +3144,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 219,
+      "id": 220,
       "name": "Manatee County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -3144,11 +3158,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 220,
+      "id": 221,
       "name": "Medicaid Pharmaceutical and Therapeutics Committee",
       "domain": "health",
       "totalSeats": null,
@@ -3158,11 +3172,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 221,
+      "id": 222,
       "name": "Medical Examiners Commission",
       "domain": "health",
       "totalSeats": null,
@@ -3172,11 +3186,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 222,
+      "id": 223,
       "name": "Merritt Island Library District Board, Brevard County",
       "domain": "education",
       "totalSeats": null,
@@ -3186,11 +3200,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 223,
+      "id": 224,
       "name": "Metropolitan Planning Organization of Miami-Dade County",
       "domain": "justice",
       "totalSeats": null,
@@ -3200,11 +3214,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 224,
+      "id": 225,
       "name": "Miami River Commission Policy Committee",
       "domain": "justice",
       "totalSeats": null,
@@ -3214,11 +3228,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 225,
+      "id": 226,
       "name": "Mid-Bay Bridge Authority, Okaloosa County",
       "domain": "justice",
       "totalSeats": null,
@@ -3228,11 +3242,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 226,
+      "id": 227,
       "name": "Monroe County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -3242,11 +3256,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 227,
+      "id": 228,
       "name": "North Central Florida Regional Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -3256,11 +3270,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 228,
+      "id": 229,
       "name": "North Central Florida Regional Planning Council, Region Three",
       "domain": "justice",
       "totalSeats": null,
@@ -3270,11 +3284,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 229,
+      "id": 230,
       "name": "Northeast Florida Regional Planning Council, Region Four",
       "domain": "justice",
       "totalSeats": null,
@@ -3284,11 +3298,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 230,
+      "id": 231,
       "name": "Northwest Florida Regional Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -3298,11 +3312,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 231,
+      "id": 232,
       "name": "Northwest Florida Water Management District Governing Board",
       "domain": "environment",
       "totalSeats": null,
@@ -3312,11 +3326,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 232,
+      "id": 233,
       "name": "One Church, One Child of Florida Corporation",
       "domain": "justice",
       "totalSeats": null,
@@ -3326,11 +3340,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 233,
+      "id": 234,
       "name": "Orange County Board of County Commissioners",
       "domain": "justice",
       "totalSeats": null,
@@ -3340,11 +3354,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 234,
+      "id": 235,
       "name": "Orange County Clerk of the Circuit Court and Comptroller",
       "domain": "justice",
       "totalSeats": null,
@@ -3354,11 +3368,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 235,
+      "id": 236,
       "name": "Palm Beach County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -3368,11 +3382,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 236,
+      "id": 237,
       "name": "Palm Beach State College District Board of Trustees",
       "domain": "education",
       "totalSeats": null,
@@ -3382,11 +3396,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 237,
+      "id": 238,
       "name": "Pasco County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -3396,11 +3410,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 238,
+      "id": 239,
       "name": "Pinellas County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -3410,11 +3424,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 239,
+      "id": 240,
       "name": "Port St. Joe Port Authority",
       "domain": "justice",
       "totalSeats": null,
@@ -3424,11 +3438,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 240,
+      "id": 241,
       "name": "Prison Rehabilitative Industries and Diversified Enterprises, Inc., Board of Directors (PRIDE)",
       "domain": "justice",
       "totalSeats": null,
@@ -3438,11 +3452,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 241,
+      "id": 242,
       "name": "Public Swimming and Bathing Facilities Advisory Review Board",
       "domain": "justice",
       "totalSeats": null,
@@ -3452,11 +3466,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 242,
+      "id": 243,
       "name": "Rare Disease Advisory Council",
       "domain": "justice",
       "totalSeats": null,
@@ -3466,11 +3480,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 243,
+      "id": 244,
       "name": "Regulatory Council of Community Association Managers",
       "domain": "justice",
       "totalSeats": null,
@@ -3480,11 +3494,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 244,
+      "id": 245,
       "name": "Rehabilitation Council for the Blind",
       "domain": "disability",
       "totalSeats": null,
@@ -3494,11 +3508,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 245,
+      "id": 246,
       "name": "Sarasota County Charter Review Board",
       "domain": "education",
       "totalSeats": null,
@@ -3508,11 +3522,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 246,
+      "id": 247,
       "name": "Sarasota Manatee Airport Authority",
       "domain": "justice",
       "totalSeats": null,
@@ -3522,11 +3536,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 247,
+      "id": 248,
       "name": "School Board of Flagler County",
       "domain": "education",
       "totalSeats": null,
@@ -3536,11 +3550,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 248,
+      "id": 249,
       "name": "School Board of Highlands County",
       "domain": "education",
       "totalSeats": null,
@@ -3550,11 +3564,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 249,
+      "id": 250,
       "name": "School Board of Miami-Dade County",
       "domain": "education",
       "totalSeats": null,
@@ -3564,11 +3578,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 250,
+      "id": 251,
       "name": "Seagrass Restoration Technology Development Initiative Technology Advisory Council",
       "domain": "justice",
       "totalSeats": null,
@@ -3578,11 +3592,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 251,
+      "id": 252,
       "name": "Seminole County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -3592,11 +3606,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 252,
+      "id": 253,
       "name": "Seminole State College of Florida District Board of Trustees",
       "domain": "education",
       "totalSeats": null,
@@ -3606,11 +3620,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 253,
+      "id": 254,
       "name": "Sheriff of Pasco County",
       "domain": "justice",
       "totalSeats": null,
@@ -3620,11 +3634,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 254,
+      "id": 255,
       "name": "South Broward Hospital District",
       "domain": "health",
       "totalSeats": null,
@@ -3634,11 +3648,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 255,
+      "id": 256,
       "name": "South Florida Regional Planning Council, Region Eleven",
       "domain": "justice",
       "totalSeats": null,
@@ -3648,11 +3662,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 256,
+      "id": 257,
       "name": "South Florida Water Management District Governing Board",
       "domain": "environment",
       "totalSeats": null,
@@ -3662,11 +3676,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 257,
+      "id": 258,
       "name": "Southeast Interstate Low-Level Radioactive Waste Management Commission",
       "domain": "justice",
       "totalSeats": null,
@@ -3676,11 +3690,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 258,
+      "id": 259,
       "name": "Southeast Volusia Hospital District",
       "domain": "health",
       "totalSeats": null,
@@ -3690,11 +3704,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 259,
+      "id": 260,
       "name": "Southwest Florida Regional Planning Council, Region Nine",
       "domain": "justice",
       "totalSeats": null,
@@ -3704,11 +3718,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 260,
+      "id": 261,
       "name": "Southwest Florida Water Management District Governing Board",
       "domain": "environment",
       "totalSeats": null,
@@ -3718,11 +3732,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 261,
+      "id": 262,
       "name": "Space Florida Board of Directors",
       "domain": "justice",
       "totalSeats": null,
@@ -3732,11 +3746,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 262,
+      "id": 263,
       "name": "St. Johns River Water Management District Governing Board",
       "domain": "environment",
       "totalSeats": null,
@@ -3746,11 +3760,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 263,
+      "id": 264,
       "name": "St. Lucie County Fire District",
       "domain": "justice",
       "totalSeats": null,
@@ -3760,11 +3774,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 264,
+      "id": 265,
       "name": "State Apprenticeship Advisory Council",
       "domain": "housing",
       "totalSeats": null,
@@ -3774,11 +3788,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 265,
+      "id": 266,
       "name": "State Board of Education",
       "domain": "education",
       "totalSeats": null,
@@ -3788,11 +3802,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 266,
+      "id": 267,
       "name": "State College of Florida, Manatee-Sarasota District Board of Trustees",
       "domain": "education",
       "totalSeats": null,
@@ -3802,11 +3816,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 267,
+      "id": 268,
       "name": "State Council for Interstate Juvenile Offender Supervision",
       "domain": "justice",
       "totalSeats": null,
@@ -3816,11 +3830,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 268,
+      "id": 269,
       "name": "State Emergency Response Commission",
       "domain": "justice",
       "totalSeats": null,
@@ -3830,11 +3844,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 269,
+      "id": 270,
       "name": "State Historical Records Advisory Board",
       "domain": "justice",
       "totalSeats": null,
@@ -3844,11 +3858,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 270,
+      "id": 271,
       "name": "State of Florida Correctional Medical Authority",
       "domain": "health",
       "totalSeats": null,
@@ -3858,11 +3872,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 271,
+      "id": 272,
       "name": "State Retirement Commission",
       "domain": "justice",
       "totalSeats": null,
@@ -3872,11 +3886,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 272,
+      "id": 273,
       "name": "Statewide Council on Opioid Abatement",
       "domain": "health",
       "totalSeats": null,
@@ -3886,11 +3900,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 273,
+      "id": 274,
       "name": "Statewide Drug Policy Advisory Council",
       "domain": "health",
       "totalSeats": null,
@@ -3900,11 +3914,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 274,
+      "id": 275,
       "name": "Suicide Prevention Coordinating Council",
       "domain": "justice",
       "totalSeats": null,
@@ -3914,11 +3928,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 275,
+      "id": 276,
       "name": "Sunshine Genetics Consortium Oversight Board",
       "domain": "justice",
       "totalSeats": null,
@@ -3928,11 +3942,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 276,
+      "id": 277,
       "name": "Sunshine Water Control District Board of Supervisors",
       "domain": "environment",
       "totalSeats": null,
@@ -3942,11 +3956,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 277,
+      "id": 278,
       "name": "Suwannee River Water Management District Governing Board",
       "domain": "environment",
       "totalSeats": null,
@@ -3956,11 +3970,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 278,
+      "id": 279,
       "name": "Tampa Bay Regional Planning Council, Region Eight",
       "domain": "justice",
       "totalSeats": null,
@@ -3970,11 +3984,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 279,
+      "id": 280,
       "name": "Tampa Port Authority",
       "domain": "justice",
       "totalSeats": null,
@@ -3984,11 +3998,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 280,
+      "id": 281,
       "name": "Tampa-Hillsborough County Expressway Authority",
       "domain": "justice",
       "totalSeats": null,
@@ -3998,11 +4012,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 281,
+      "id": 282,
       "name": "The Council on the Social Status of Black Men and Boys",
       "domain": "justice",
       "totalSeats": null,
@@ -4012,11 +4026,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 282,
+      "id": 283,
       "name": "The James Patrick Memorial Work Incentive Personal Attendant Services and Employees Assistance Program Oversight Council",
       "domain": "justice",
       "totalSeats": null,
@@ -4026,11 +4040,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 283,
+      "id": 284,
       "name": "Tobacco Education and Use Prevention Advisory Council",
       "domain": "education",
       "totalSeats": null,
@@ -4040,11 +4054,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 284,
+      "id": 285,
       "name": "Treasure Coast Regional Planning Council, Region Ten",
       "domain": "justice",
       "totalSeats": null,
@@ -4054,11 +4068,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 285,
+      "id": 286,
       "name": "Triumph Gulf Coast, Inc. Board of Directors",
       "domain": "justice",
       "totalSeats": null,
@@ -4068,11 +4082,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 286,
+      "id": 287,
       "name": "Union County Housing Authority",
       "domain": "housing",
       "totalSeats": null,
@@ -4082,11 +4096,25 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 287,
+      "id": 288,
+      "name": "University of North Florida Board of Trustees",
+      "domain": "education",
+      "totalSeats": null,
+      "vacantSeats": 0,
+      "vacantSince": null,
+      "authority": "Governor's Appointments Office",
+      "constituent": null,
+      "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
+      "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
+      "lastVerified": "2026-11-30",
+      "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
+    },
+    {
+      "id": 289,
       "name": "Valencia College District Board of Trustees",
       "domain": "education",
       "totalSeats": null,
@@ -4096,11 +4124,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 288,
+      "id": 290,
       "name": "Wekiva River Basin Commission",
       "domain": "justice",
       "totalSeats": null,
@@ -4110,11 +4138,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 289,
+      "id": 291,
       "name": "West Florida Regional Planning Council, Region One",
       "domain": "justice",
       "totalSeats": null,
@@ -4124,11 +4152,11 @@
       "constituent": null,
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list"
     },
     {
-      "id": 290,
+      "id": 292,
       "name": "Florida State Board of Education",
       "domain": "education",
       "totalSeats": 7,
@@ -4138,7 +4166,7 @@
       "constituent": "Florida K-12 students & families",
       "applyUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
       "sourceUrl": "https://eogforms.eog.myflorida.com/pages/SeatApplication.aspx",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "criticalNote": "Listed in the Governor's Board Seat Application (inventory); FL publishes no central vacancy list",
       "mandate": "Chief policy body for Florida public education. Seven members appointed by the Governor to staggered four-year terms, Senate-confirmed (Fla. Const. art. IX).",
       "seatSource": "https://www.flsenate.gov/Laws/Constitution#A9S02"
