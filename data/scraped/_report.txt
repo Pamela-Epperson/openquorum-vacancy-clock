@@ -2,7 +2,7 @@ CO: 70 rows (25 full / 45 provisional) — missing: totalSeats×45, constituent�
 WA: 126 rows (24 full / 102 provisional) — missing: totalSeats×102, constituent×102
 OR: FAILED — HTTP 429
 CA: 253 rows (31 full / 222 provisional) — missing: totalSeats×222, constituent×222
-FL: 290 rows (30 full / 260 provisional) — missing: totalSeats×260, constituent×260
+FL: 313 rows (30 full / 283 provisional) — missing: totalSeats×283, constituent×283
 OH: 102 rows (25 full / 77 provisional) — missing: totalSeats×77, constituent×77
 TX: 263 rows (40 full / 223 provisional) — missing: totalSeats×223, constituent×223
 AZ: 48 rows (13 full / 35 provisional) — missing: totalSeats×35, constituent×35
@@ -12,7 +12,7 @@ WI: manual state — staged data maintained by hand in data/scraped/WI.json
 MS: manual state — staged data maintained by hand in data/scraped/MS.json
 AL: manual state — staged data maintained by hand in data/scraped/AL.json
 LA: manual state — staged data maintained by hand in data/scraped/LA.json
-SC: 128 rows (18 full / 110 provisional) — missing: totalSeats×110, constituent×110
+SC: 127 rows (18 full / 109 provisional) — missing: totalSeats×109, constituent×109
 MI: manual state — staged data maintained by hand in data/scraped/MI.json
 IN: manual state — staged data maintained by hand in data/scraped/IN.json
 TN: manual state — staged data maintained by hand in data/scraped/TN.json
